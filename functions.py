@@ -15,169 +15,278 @@ function_name(parameters {optional})
 
 """
 
-# def greetingMessage():
-#     print("Hello User!")
-#     print("Welcome to Python Programming!")
-#     print("I like pizza!")
-#     print()
+# def greetUser():
+#     print("Hello User")
+
+# greetUser()
+# greetUser(),
+# greetUser()
 
 
-# greetingMessage()
 
-# greetingMessage()
+""" 
+Parameters : Parameters are variable which a function can accept when it's called
+Arguements : Arguements are data which we pass when we call a function
+    There are 3 Types Arguements : 
+        Positional Arguements
+        Keyword Arguements
+        Default Arguements
+"""
+# def greetUser(userName, age):
+#     print(f"Hello {userName}")
+#     print(f"You are {age} years old")
 
-# greetingMessage()
+# greetUser(age = 18, userName = "ajay")
+# greetUser("Vireshvar", 18)
+
+
+# def addTwoNumber(a, b):
+#     result = a + b 
+#     print(result)
+
+# Positional Arguement
+# addTwoNumber(3, 5)
+# addTwoNumber(9, 7)
+
+# Keyword Arguements
+# addTwoNumber(b = 7, a = 3)
+
+""" 
+Find Maximum of Three Numbers
+- Function: findMaximum(a, b, c)
+- Task: Accept three numbers and print the largest number.
+"""
+
+# def findMaximum(a, b, c):
+#     if a > b and a > c:
+#         print("A is greater", a)
+#     elif b > c:
+#         print("B is greater", b)
+#     else:
+#         print("C is greater", c)
+
+# findMaximum(18,17,19)
+# findMaximum(b = 20, c = 14, a = 15)
 
 
 """
-Define a function, that prints the table of 5
-Call the function 5 times
+2. Calculate Simple Interest
+- Function: calculateSimpleInterest(principal, rate, time)
+- Task: Calculate and print simple interest.
+- Formula: (P × R × T) / 100
+"""
 
-    def multiplicationTable():
-        for i in range(1, 11):
-            print(f"5 X {i} = { 5 * i }")
-        print("------------------------------")
+# def calculateSimpleInterest(principal, rate, time):
+#     simpleInterst = (principal * rate * time) / 100
+#     print(simpleInterst)
 
-But this function is limited to printing only Multiplication table of 5
-We want that we can use this logic to get any Multiplication table
+# calculateSimpleInterest(50000, 7, 5)
+# calculateSimpleInterest(10000, 5, 2)
 
-# Parameters
-Parameters are variable limited to only function calls, that a function can accept data from
+"""
+3. Temperature Converter
+- Function: convertTemperature(celsius)
+- Task: Convert Celsius into Fahrenheit and print the result.
+- Formula: (C × 9/5) + 32
+"""
 
-def func(variable1, variable2, ....):
-    print(variable1)
-    print(variable2)
+# def convertTemperature(celcius):
+#     farenheit = (celcius * 9/5) + 32
+#     print(farenheit,"F")
 
-func() # The function call like this will fail.. WHY? We have not provided any ARGUEMENTS
+# convertTemperature(-40)
+# convertTemperature(32)
 
-func(10, 20)
-func(variable1 = 10, variable2 = 20)
+"""
+Vowel Counter
+- Create a function that accepts a string and returns the total number of vowels in it.
+- Example: "Programming" → 3
+"""
+# def vowelCounter(string):
+#     count = 0
+#     for char in string.lower():
+#         if char in "aeiou":
+#             count += 1
+#     return count
 
-Arguements are Data which are passed to the function whenever the function is called
+# print(vowelCounter("Hello World"))
+# print(vowelCounter("India"))
+
+"""
+Reverse Word
+- Create a function that accepts a word and returns its reverse.
+- Example: "Python" → "nohtyP"
+"""
+# def reverse(str):
+#     return str[::-1]
+
+# print(reverse("Hello"))
+"""
+Prime Numbers Between Two Values
+- Accept two numbers and return a list of all prime numbers between them.
+- Example: 10, 30 → [11, 13, 17, 19, 23, 29]
+"""
+
+# def primeInRange(low, high):
+#     primeList = []
+#     for i in range(low, high + 1):
+#         factor = 0
+#         for j in range(1, i+1):
+#             if i % j == 0:
+#                 factor += 1
+
+#         if factor == 2:
+#             primeList.append(i)
+
+#     return primeList
+
+# print(primeInRange(10, 30))
+
+
+""" 
+Armstrong Number Checker
+- Accept a number and check whether it is an Armstrong number.
+- Example: 153 → True
+
+Count of digits = 3
+
+1^3 + 5^3 + 3^3
+= 1 + 125 + 27 = 153
+"""
+
+# def armstrongCheck(number):
+#     count = 0 
+#     copy_n = number
+#     while copy_n >= 1:
+#         count += 1
+#         copy_n //= 10
+
+#     copy_n = number
+#     sum = 0
+#     while copy_n >= 1:
+#         sum += (copy_n % 10) ** count
+#         copy_n //= 10
+
+#     return sum == number
+# print(armstrongCheck(153))
+# print(armstrongCheck(152))
+
+
+""" 
+Ticket Price Calculator
+- Accept a person's age and return the ticket price.
+- Below 5: Free
+- 5 – 17: ₹100
+- 18 – 59: ₹200
+- 60 and above: ₹120
+"""
+
+# def ticketCalculator(age):
+#     if age < 5:
+#         return 0
+#     elif age >= 5 and age <= 17:
+#         return 100
+#     elif age >= 18 and age <= 59:
+#         return 200
+#     else:
+#         return 120
+
+# print(ticketCalculator(3))
+# print(ticketCalculator(13))
+# print(ticketCalculator(30))
+# print(ticketCalculator(80))
+"""
+Marks Above Average
+- Accept a list of student marks.
+- Calculate the average.
+- Return all marks greater than the average.
+"""
+
+# def marksAboveAverage(marks):
+#     avg = sum(marks) / len(marks)
+
+#     aboveAverage = []
+
+#     for i in marks:
+#         if i > avg:
+#             aboveAverage.append(i)
+
+#     return aboveAverage
+
+# print(marksAboveAverage([10, 20, 30, 40, 50]))
 
 
 """
-# def multiplicationTable():
-#     for i in range(1, 11):
-#         print(f"5 X {i} = { 5 * i }")
-#     print("------------------------------")
-
-# for i in range(5):
-#     multiplicationTable()
-
-# multiplicationTable()
-# multiplicationTable()
-# multiplicationTable()
-# multiplicationTable()
-# multiplicationTable()
-
-def multiplicationTable(number):
-    for i in range(1, 11):
-        print(f"{number} X {i} = { number * i }")
-    print("------------------------------")
-
-multiplicationTable(number=5)
-multiplicationTable(7)
-
-
-
-
-"""
-Enter Student Details, and print the student details in Following order
-First Name : first_name  
-Last Name : last_name
-College Name : college_name
-Marks : [marks1, marks2, marks3, marks4, marks5]
-Total Marks : total_marks
-Average Marks : average_marks
-
-def printDetails(parameter(s)):
-    # 
-
-# INPUT BEFORE CALLING
-printDetails(arguement(s))
-
+Mobile Recharge Validator
+- Accept recharge amount and return the corresponding plan category.
+- Below ₹100: Basic
+- ₹100–₹299: Standard
+- ₹300–₹599: Premium
+- ₹600 and above: Unlimited
 """
 
+# def recharge(amount):
+#     if amount < 100: 
+#         return "Basic"
+#     elif amount >= 100 and amount <= 299:
+#         return "Standard"
+#     elif amount >= 300 and amount <= 599:
+#         return "Premium"
+#     else:
+#         return "Unlimited"
+
+# print(recharge(59))
+# print(recharge(159))
+# print(recharge(359))
+# print(recharge(959))
+
+"""
+Patient BMI Calculator
+- Create a function calculate_bmi(weight, height).
+- Accept patient weight in kilograms and height in metres.
+- Calculate and return BMI.
+
+BMI = WEIGHT / HEIGHT ^ 2
+
+- Example: weight = 70, height = 1.75 → 22.86
+"""
+
+# def calculateBMI(weight, height):
+#     return weight / height ** 2
+
+# print(calculateBMI(97, 5.83))
+
+""" 
+• Underweight: Below 18.5 (higher risk of nutritional deficiency)
+• Healthy / Normal Weight: 18.5 – 24.9
+• Overweight: 25.0 – 29.9
+• Obesity Class I: 30.0 – 34.9
+• Obesity Class II: 35.0 – 39.9
+• Obesity Class III (Severe): 40.0 or higher
+"""
+
+# def calculateBMI(weight, height):
+#     bmi = weight / (height ** 2)
+
+#     print("Your BMI Is : ", bmi)
+
+#     if bmi < 18.5:
+#         print("Underweight")
+#     elif bmi >= 18.5 and bmi < 25:
+#         print("Healthy/ Normal Weight")
+#     elif bmi >= 25 and bmi < 30:
+#         print("Overweight")
+#     elif bmi >= 30 and bmi < 35:
+#         print("Obesity Class I")
+#     elif bmi >= 35 and bmi < 40:
+#         print("Obesity Class II")
+#     elif bmi >= 40:
+#         print("Obesity Class III (SEVERE)")
+
+# while True:
+#     weight = float(input("Enter your weight in Kilograms : "))
+#     height = float(input("Enter your Height in Meters : "))
+#     calculateBMI(weight, height)
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-# n = int(input("Enter number of Total items : "))
-# r = int(input("Enter number of Selected items : "))
-# n_r = n - r 
-
-# multiplier = 1
-# for i in range(1, n+1):
-#     multiplier *= i 
-# n_fact = multiplier
-# print(n, multiplier)
-
-# multiplier = 1
-# for i in range(1, r+1):
-#     multiplier *= i 
-# r_fact = multiplier
-# print(r, multiplier)
-
-# multiplier = 1
-# for i in range(1, n_r+1):
-#     multiplier *= i
-# n_r_fact = multiplier 
-# print(n_r, multiplier)
-
-
-# print("Combinations : ", n_fact / (r_fact * n_r_fact) )

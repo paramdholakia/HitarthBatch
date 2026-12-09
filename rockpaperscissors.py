@@ -1,37 +1,51 @@
-while True:
-    print("Do you want to start a new game? if yes type Y else N")
-    userChoice = input("Enter your Choice : ")
+print("Welcome to Rock Paper Scissors")
 
-    if userChoice == "N":
-        print("Exiting the game")
-        break
+p1Score = 0
+p2Score = 0
 
-    print("Welcome to Rock Paper Scissors!")
+while p1Score < 5 and p2Score < 5: # Game Loop
     print("1 = Rock")
     print("2 = Paper")
     print("3 = Scissors")
 
-    player1 = int(input("Player 1 Choose your action : "))
-    player2 = int(input("Player 2 Choose your action : "))
+    p1Move = int(input("Enter Player 1 Move : "))
+    p2Move = int(input("Enter Player 2 Move : "))
 
-    if player1 == 1:
-        if player2 == 2:
-            print("Player 2 wins")
-        elif player2 == 3:
-            print("Player 1 Wins") 
+    if p1Move < 1 or p1Move > 3 or p2Move > 3 or p2Move < 1:
+        continue
+
+
+    # Game Logic
+    if p1Move == 1: # Player 1 Chooses Rock
+        if p2Move == 1:
+            print("IT'S A TIE!")
+        elif p2Move == 2:
+            print("Player 2 Won!")
+            p2Score += 1
         else:
-            print("It's a TIE!")
-    elif player1 == 2:
-        if player2 == 3:
-            print("Player 2 wins")
-        elif player2 == 1:
-            print("Player 1 Wins") 
+            print("Player 1 Won!")
+            p1Score += 1
+    elif p1Move == 2: # Paper
+        if p2Move == 2:
+            print("IT'S A TIE!")
+        elif p2Move == 3:
+            print("Player 2 Won!")
+            p2Score += 1
         else:
-            print("It's a TIE!")
-    else:
-        if player2 == 1:
-            print("Player 2 wins")
-        elif player2 == 2:
-            print("Player 1 Wins") 
+            print("Player 1 Won!")
+            p1Score += 1
+    else: # Scissors 
+        if p2Move == 3:
+            print("IT'S A TIE!")
+        elif p2Move == 1:
+            print("Player 2 Won!")
+            p2Score += 1
         else:
-            print("It's a TIE!")
+            print("Player 1 Won!")
+            p1Score += 1
+
+    print("\n----------------------------------------------------")
+    print("\n-------------------ScoreBoard-----------------------")
+    print("Player 1 Score : ", p1Score)
+    print("Player 2 Score : ", p2Score)
+    print("\n----------------------------------------------------")

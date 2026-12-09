@@ -132,11 +132,6 @@ row = 4
 **
 *
 """
-# n = int(input("Enter a number : "))
-# for i in range(n, 0, -1):
-#     for j in range(i):
-#         print("*",end="")
-#     print()
 
 """ 
     * # i = 1, j = 1
@@ -144,22 +139,6 @@ row = 4
   *** # i = 3, j = 1, 2, 3
  **** # i = 4, j = 1, 2, 3, 4
 *****
-"""
-# n = int(input("Enter a number : "))
-# for i in range(1, n+1):
-#     print(" " * (n-i) , end="")
-#     for j in range(1, i+1):
-#         print("*", end="")
-#     print()
-
-"""
-5
-i  " " * (n-i)      j loop
-1   5-1= 4 Times    1 -> *
-2   5-2= 3 Times    1,2 -> **
-3   5-3= 2 Times    1,2,3 -> ***
-4   5-4= 1 Time     1,2,3,4 -> ****
-5   5-5= 0 Time     1,2,3,4,5 -> *****
 """
 
 
@@ -171,12 +150,6 @@ i  " " * (n-i)      j loop
    **
     *
 """
-# n = int(input("Enter a number : "))
-# for i in range(5, 0, -1):
-#     print(" " * (n-i), end="")
-#     for j in range(i):
-#         print("*",end="")
-#     print()
 
 """ 
 * * * * *
@@ -185,12 +158,6 @@ i  " " * (n-i)      j loop
       * *
         *
 """
-# n = int(input("Enter a number : "))
-# for i in range(5, 0, -1):
-#     print(" " * (n-i)*2, end="")
-#     for j in range(i):
-#         print("* ",end="")
-#     print()
 
 """
     *
@@ -200,11 +167,6 @@ i  " " * (n-i)      j loop
 * * * * *
 """
 
-# for i in range(5):
-#     print(" "* (4-i), end="")
-#     for j in range(i+1):
-#         print("*", end=" ")
-#     print()
 
 """
 * * * * *
@@ -214,12 +176,6 @@ i  " " * (n-i)      j loop
     *
 """
 
-# n = int(input("Enter a number : "))
-# for i in range(n, 0, -1):
-#     print(" "* (n-i), end="")
-#     for j in range(i):
-#         print("*", end=" ")
-#     print()
 
 """
     *
@@ -232,20 +188,6 @@ i  " " * (n-i)      j loop
    * *
     *
 """
-# n=int(input("enter number:"))
-
-# for i in range(n):
-#     print(" " * (n-i-1), end="")
-#     for j in range(i+1):
-#         print("*", end=" ")
-#     print()
-
-# for i in range(n-1, 0, -1):
-#     print(" " * (n - i), end="")
-
-#     for j in range(i):
-#         print("*", end=" ")
-#     print()
 
 
 """
@@ -255,14 +197,6 @@ i  " " * (n-i)      j loop
 *       *
 * * * * *
 """
-# n = int(input("Enter a number : "))
-# for i in range(n):
-#     for j in range(n):
-#         if i == 0 or i == n-1 or j == 0 or j == n-1:
-#             print("*", end=" ")
-#         else:
-#             print(" ", end=" ")
-#     print()
 
 """ 
 * * * * * * * * * *
@@ -272,16 +206,6 @@ i  " " * (n-i)      j loop
 
 n and m
 """
-# n = int(input("Enter Length : "))
-# m = int(input("Enter Width : "))
-
-# for i in range(n):
-#     for j in range(m):
-#         if i == 0 or i == n-1 or j == 0 or j == m-1:
-#             print("*", end=" ")
-#         else:
-#             print(" ", end=" ")
-#     print()
 
 """ 
 *
@@ -290,14 +214,6 @@ n and m
 *     *
 * * * * *
 """
-# n = int(input("Enter a number : "))
-# for i in range(n):
-#     for j in range(n):
-#         if j == i or j == 0 or i == n-1:
-#             print("*", end=" ")
-#         else:
-#             print(" ", end=" ")
-#     print()
 
 """ 
     *
@@ -306,28 +222,6 @@ n and m
  *     *
 * * * * *
 """
-
-# n = int(input("Enter a number : "))
-
-# for i in range(1, n + 1): # 1 to n
-#     print(" " * (n - i), end="")
-
-#     for j in range(1, i + 1):
-#         if j == 1 or j == i or i == n:
-#             print("*", end=" ")
-#         else:
-#             print(" ", end=" ")
-
-#     print()
-
-# for i in range(n, 0, -1): # n to 1
-#     print(" "*(n-i), end="")
-#     for j in range(1, i+1):
-#         if j == i or j == 1 or i == n:
-#             print("*", end=" ")
-#         else:
-#             print(" ", end=" ")
-#     print()
 
 """ 
     * 
@@ -341,29 +235,6 @@ n and m
     * 
 
 """
-
-# n = int(input("Enter a number : "))
-
-# for i in range(1, n + 1): # 1 to n
-#     print(" " * (n - i), end="")
-
-#     for j in range(1, i + 1):
-#         if j == 1 or j == i:
-#             print("*", end=" ")
-#         else:
-#             print(" ", end=" ")
-
-#     print()
-# for i in range(n-1, 0, -1): 
-#     print(" " * (n - i), end="")
-
-#     for j in range(1, i + 1):
-#         if j == 1 or j == i:
-#             print("*", end=" ")
-#         else:
-#             print(" ", end=" ")
-
-#     print()
 
 
 """
@@ -380,16 +251,6 @@ i = 1 : (3 * 2) - 1 = 5
 *         *
 """
 
-# n = int(input("Enter a number : "))
-# for i in range(n):
-#     for j in range(i+1):
-#         print("*", end=" ")
-
-#     #!TODO SPACE LOGIC IMPLEMENTATION
-
-#     for j in range(i+1):
-#         print("*", end=" ")
-#     print()
 
 
 
@@ -403,10 +264,6 @@ i = 1 : (3 * 2) - 1 = 5
 4 4 4 4
 5 5 5 5
 """
-# for i in range(1, 5):
-#     for j in range(1, 5):
-#         print(i, end=" ")
-#     print()
 
 """
 1 2 3 4
@@ -414,10 +271,7 @@ i = 1 : (3 * 2) - 1 = 5
 1 2 3 4
 1 2 3 4
 """
-# for i in range(4):
-#     for j in range(1, 5):
-#         print(j, end=" ")
-#     print()
+
 
 """
 1
@@ -427,10 +281,6 @@ i = 1 : (3 * 2) - 1 = 5
 1 2 3 4 5
 """
 
-# for i in range(1, 6):
-#     for j in range(1, i+1):
-#         print(j, end=" ")
-#     print()
 
 
 """ 
@@ -440,10 +290,7 @@ i = 1 : (3 * 2) - 1 = 5
 4 4 4 4
 5 5 5 5 5
 """
-# for i in range(1, 6):
-#     for j in range(1, i+1):
-#         print(i, end=" ")
-#     print()
+
 
 """
 1 2 3 4 5
@@ -452,10 +299,7 @@ i = 1 : (3 * 2) - 1 = 5
 1 2
 1
 """
-# for i in range(5, 0, -1):
-#     for j in range(1, i+1):
-#         print(j, end=" ")
-#     print()
+
 
 """ 
 5 5 5 5 5
@@ -464,10 +308,6 @@ i = 1 : (3 * 2) - 1 = 5
 2 2
 1
 """
-# for i in range(5, 0, -1):
-#     for j in range(1, i+1):
-#         print(i, end=" ")
-#     print()
 
 
 """ 
@@ -479,12 +319,6 @@ Floyd's Triangle Problem
 11 12 13 14 15
 """
 
-# counter = 1
-# for i in range(1, 6):
-#     for j in range(1, i+1):
-#         print(counter, end=" ")
-#         counter += 1
-#     print()
 
 """
 1
@@ -493,10 +327,6 @@ Floyd's Triangle Problem
 4 3 2 1
 5 4 3 2 1
 """
-# for i in range(1, 6):
-#     for j in range(i, 0, -1):
-#         print(j, end=" ")
-#     print()
 
 
 """
@@ -506,11 +336,7 @@ Floyd's Triangle Problem
  1 2 3 4
 1 2 3 4 5
 """
-# for i in range(1, 6):
-#     print(" " * (5-i), end="")
-#     for j in range(1, i+1):
-#         print(j, end=" ")
-#     print()
+
 
 """
     1
@@ -519,16 +345,6 @@ Floyd's Triangle Problem
  1234321
 123454321
 """
-# for i in range(1, 6):
-#     print(" " * (5-i), end="")
-#     for j in range(1, i+1):
-#         print(j, end="")
-    
-#     for j in range(i-1, 0, -1):
-#         print(j, end="")
-
-#     print()
-
 
 # ------------------------------------
 
@@ -545,18 +361,10 @@ indexes should be different and return any combination
 indices     0   1   2   3   4
            -------------------
 nums        1   2   3   4   5
-            i   j   
 
 pairs = (2, 5)
 pairs = (3, 4)
 """
-nums = [1, 2, 3, 4, 5]
-target = int(input("Input Target : "))
-
-for i in range(0, len(nums)):
-    for j in range(i+1, len(nums)):
-        if target == nums[i] + nums[j]:
-            print(f"pairs = ({i}, {j})")
 
 # ------------------------------------
 
